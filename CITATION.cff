@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the repository and the AAFAQ dataset."
+title: "AAFAQ Arabic NLP Pipeline"
+type: software
+authors:
+  - family-names: "Aldous"
+    given-names: "Abdullah Mahmoud"
+version: 1.0.0
+date-released: 2026-07-19
+license: MIT

@@ -1,0 +1,24 @@
+{
+  "status": "historical_saved_notebook_outputs",
+  "warning": "These metrics predate the grouped train/validation/test split added to the public notebooks and should not be treated as final benchmark results.",
+  "classification": [
+    {"representation": "TF-IDF (no stem)", "model": "Logistic Regression", "accuracy": 0.767465, "f1_macro": 0.709798, "f1_weighted": 0.766863},
+    {"representation": "Pre-trained AraVec SG", "model": "SVM", "accuracy": 0.788423, "f1_macro": 0.740226, "f1_weighted": 0.787437},
+    {"representation": "FastText", "model": "SVM", "accuracy": 0.716567, "f1_macro": 0.660179, "f1_weighted": 0.714965},
+    {"representation": "AraBERT embeddings", "model": "SVM", "accuracy": 0.808383, "f1_macro": 0.738311, "f1_weighted": 0.807207},
+    {"representation": "Qwen embeddings", "model": "SVM", "accuracy": 0.739521, "f1_macro": 0.657807, "f1_weighted": 0.736461},
+    {"representation": "E5 embeddings", "model": "SVM", "accuracy": 0.827345, "f1_macro": 0.775142, "f1_weighted": 0.826282},
+    {"representation": "BGE embeddings", "model": "SVM", "accuracy": 0.799401, "f1_macro": 0.756100, "f1_weighted": 0.798560},
+    {"representation": "Fine-tuned AraBERT", "model": "Transformer classifier", "accuracy": 0.842315, "f1_macro": 0.775063, "f1_weighted": 0.840439}
+  ],
+  "qa_transformers_sacrebleu": [
+    {"model": "mT5-small + LoRA", "bleu": 4.042678},
+    {"model": "Qwen2.5-0.5B-Instruct + LoRA", "bleu": 11.484128},
+    {"model": "AraGPT2-base + LoRA", "bleu": 1.220920}
+  ],
+  "qa_seq2seq_nltk_bleu": [
+    {"encoder": "TF-IDF", "decoder": "GRU", "bleu": 0.037143},
+    {"encoder": "AraBERT", "decoder": "GRU", "bleu": 0.088751},
+    {"encoder": "BGE-M3", "decoder": "GRU", "bleu": 0.096279}
+  ]
+}

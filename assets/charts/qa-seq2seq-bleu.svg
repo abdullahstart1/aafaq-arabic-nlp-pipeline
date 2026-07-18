@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="318" viewBox="0 0 1100 318">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="42" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#0f172a">Custom Seq2Seq comparison</text>
+<text x="28" y="70" font-family="Arial,sans-serif" font-size="14" fill="#64748b">NLTK corpus BLEU × 100</text>
+<text x="316" y="125" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">TF-IDF + GRU</text>
+<rect x="330" y="105" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="105" width="231.30" height="25" rx="4" fill="#0891b2"/>
+<text x="570.30" y="124" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">3.71</text>
+<text x="316" y="171" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">AraBERT + GRU</text>
+<rect x="330" y="151" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="151" width="552.68" height="25" rx="4" fill="#0891b2"/>
+<text x="891.68" y="170" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">8.88</text>
+<text x="316" y="217" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">BGE-M3 + GRU</text>
+<rect x="330" y="197" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="197" width="599.56" height="25" rx="4" fill="#0891b2"/>
+<text x="938.56" y="216" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">9.63</text>
+</svg>

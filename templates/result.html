@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AAFAQ NLP Result</title>
+    <style>
+        :root { color-scheme:dark; --bg:#0f172a; --card:#111827; --blue:#93c5fd; --green:#34d399; }
+        * { box-sizing:border-box; }
+        body { font-family:Arial,sans-serif; background:var(--bg); color:white; margin:0; padding:30px 20px; }
+        main { max-width:850px; margin:auto; }
+        h1 { font-size:1.7rem; }
+        section { background:var(--card); padding:20px; border-radius:12px; margin-bottom:14px; box-shadow:0 5px 15px rgba(0,0,0,.25); }
+        h2 { color:var(--blue); font-size:1rem; margin:0 0 8px; }
+        p { margin:0; line-height:1.55; overflow-wrap:anywhere; }
+        .highlight { color:var(--green); font-weight:700; }
+        .arabic { direction:rtl; text-align:right; font-size:1.08rem; }
+        a { display:inline-block; padding:10px 15px; background:#3b82f6; color:white; border-radius:8px; text-decoration:none; }
+        a:hover { background:#2563eb; }
+    </style>
+</head>
+<body>
+<main>
+    <h1>🧠 NLP pipeline result</h1>
+    <section><h2>Question</h2><p class="arabic" lang="ar">{{ text }}</p></section>
+    <section><h2>Predicted category</h2><p class="highlight arabic" lang="ar">{{ predicted_class }}</p></section>
+    <section><h2>Confidence</h2><p>{{ confidence }}</p></section>
+    <section><h2>Generated answer</h2><p class="arabic" lang="ar">{{ answer }}</p></section>
+    <section><h2>Translated question</h2><p>{{ translated_question }}</p></section>
+    <section><h2>Translated answer</h2><p>{{ translated_answer }}</p></section>
+    <a href="/">← Analyze another question</a>
+</main>
+</body>
+</html>

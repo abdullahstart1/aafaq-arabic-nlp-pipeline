@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="962" viewBox="0 0 1100 962">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="42" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#0f172a">AAFAQ category distribution</text>
+<text x="28" y="70" font-family="Arial,sans-serif" font-size="14" fill="#64748b">Questions</text>
+<text x="316" y="125" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">الثقافة</text>
+<rect x="330" y="105" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="105" width="634.26" height="25" rx="4" fill="#7c3aed"/>
+<text x="973.26" y="124" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">765.00</text>
+<text x="316" y="171" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">العلوم</text>
+<rect x="330" y="151" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="151" width="523.99" height="25" rx="4" fill="#7c3aed"/>
+<text x="862.99" y="170" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">632.00</text>
+<text x="316" y="217" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">التعليم</text>
+<rect x="330" y="197" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="197" width="517.36" height="25" rx="4" fill="#7c3aed"/>
+<text x="856.36" y="216" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">624.00</text>
+<text x="316" y="263" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">الصحة</text>
+<rect x="330" y="243" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="243" width="457.66" height="25" rx="4" fill="#7c3aed"/>
+<text x="796.66" y="262" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">552.00</text>
+<text x="316" y="309" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">البيئة والطاقة</text>
+<rect x="330" y="289" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="289" width="421.18" height="25" rx="4" fill="#7c3aed"/>
+<text x="760.18" y="308" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">508.00</text>
+<text x="316" y="355" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">التكنولوجيا</text>
+<rect x="330" y="335" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="335" width="376.41" height="25" rx="4" fill="#7c3aed"/>
+<text x="715.41" y="354" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">454.00</text>
+<text x="316" y="401" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">التاريخ</text>
+<rect x="330" y="381" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="381" width="346.56" height="25" rx="4" fill="#7c3aed"/>
+<text x="685.56" y="400" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">418.00</text>
+<text x="316" y="447" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">الاقتصاد والعمل</text>
+<rect x="330" y="427" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="427" width="247.07" height="25" rx="4" fill="#7c3aed"/>
+<text x="586.07" y="446" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">298.00</text>
+<text x="316" y="493" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">الجغرافيا</text>
+<rect x="330" y="473" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="473" width="175.77" height="25" rx="4" fill="#7c3aed"/>
+<text x="514.77" y="492" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">212.00</text>
+<text x="316" y="539" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">السياسة والقانون</text>
+<rect x="330" y="519" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="519" width="166.65" height="25" rx="4" fill="#7c3aed"/>
+<text x="505.65" y="538" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">201.00</text>
+<text x="316" y="585" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">الدين</text>
+<rect x="330" y="565" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="565" width="94.52" height="25" rx="4" fill="#7c3aed"/>
+<text x="433.52" y="584" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">114.00</text>
+<text x="316" y="631" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">الرياضة</text>
+<rect x="330" y="611" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="611" width="55.55" height="25" rx="4" fill="#7c3aed"/>
+<text x="394.55" y="630" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">67.00</text>
+<text x="316" y="677" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">البيولوجيا</text>
+<rect x="330" y="657" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="657" width="43.11" height="25" rx="4" fill="#7c3aed"/>
+<text x="382.11" y="676" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">52.00</text>
+<text x="316" y="723" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">الترفيه</text>
+<rect x="330" y="703" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="703" width="33.16" height="25" rx="4" fill="#7c3aed"/>
+<text x="372.16" y="722" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">40.00</text>
+<text x="316" y="769" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">السفر والسياحة</text>
+<rect x="330" y="749" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="749" width="30.68" height="25" rx="4" fill="#7c3aed"/>
+<text x="369.68" y="768" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">37.00</text>
+<text x="316" y="815" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">التطوع</text>
+<rect x="330" y="795" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="795" width="21.56" height="25" rx="4" fill="#7c3aed"/>
+<text x="360.56" y="814" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">26.00</text>
+<text x="316" y="861" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#334155">علم الاجتماع</text>
+<rect x="330" y="841" width="685" height="25" rx="4" fill="#e2e8f0"/>
+<rect x="330" y="841" width="7.46" height="25" rx="4" fill="#7c3aed"/>
+<text x="346.46" y="860" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a">9.00</text>
+</svg>

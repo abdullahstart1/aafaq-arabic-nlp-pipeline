@@ -1,0 +1,37 @@
+# Secrets
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+nlp_env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local model weights and training artifacts
+models/best_arabert_classifier_bert_emb/
+models/*.bin
+models/*.mdl
+models/*.npy
+models/*.keras
+models/*.zip
+checkpoints/
+outputs/
+*_output/
+wandb/
+runs/
+artifacts/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
