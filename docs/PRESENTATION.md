@@ -1,8 +1,8 @@
 # Presentation summary
 
-The original course presentation was used to verify the experiment narrative, comparison tables, model-selection rationale, and application screenshots incorporated into this repository.
+The sanitized [AAFAQ NLP project presentation](../AAFAQ-NLP-Project-Presentation.pptx) is included in this repository. It provides a complete walkthrough of the preprocessing, classification, question-answering, and machine-translation experiments, including comparison tables and application screenshots.
 
-The source PowerPoint is intentionally not included in the public copy because its title slide contains a private student identifier. Public-facing material is available through:
+Related public-facing material is available through:
 
 - [Project README](../README.md)
 - [Experimental results](RESULTS.md)

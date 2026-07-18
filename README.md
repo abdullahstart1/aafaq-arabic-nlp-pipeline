@@ -32,6 +32,8 @@ flowchart LR
     T2 --> UI
 ```
 
+The complete project walkthrough, experiment comparisons, and application results are available in the [AAFAQ NLP project presentation](AAFAQ-NLP-Project-Presentation.pptx). A short presentation guide is available in [docs/PRESENTATION.md](docs/PRESENTATION.md).
+
 ## Experimental highlights
 
 > [!IMPORTANT]
